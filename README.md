@@ -1,7 +1,7 @@
 # algoHeethm
 🧩 쌍희의 알고리즘 스터디 | Python & Java | 7 Problems a Week
 
-[커밋 태그](#커밋-태그) · [스터디 안내](GUIDE.md) · [8주 커리큘럼](GUIDE.md#8주-커리큘럼) · [주간 문제 목록 (Issues)](https://github.com/heeae-dev/algoHeethm/issues)
+[커밋 태그](#커밋-태그) · [스터디 안내](GUIDE.md) · [8주 커리큘럼](GUIDE.md#8주-커리큘럼) · [개인 레포 관리·양식](PERSONAL.md) · [주간 문제 목록 (Issues)](https://github.com/heeae-dev/algoHeethm/issues)
 
 **1주차 · 시작 전**　2027-01-04 ~ 2027-01-10 (한국 시간)
 

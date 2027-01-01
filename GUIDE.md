@@ -1,6 +1,6 @@
 # 쌍희 스터디 안내
 
-[풀이 현황](README.md) · [커밋 태그](README.md#커밋-태그) · [주간 문제 목록](https://github.com/heeae-dev/algoHeethm/issues)
+[풀이 현황](README.md) · [커밋 태그](README.md#커밋-태그) · [개인 레포 관리·양식](PERSONAL.md) · [주간 문제 목록](https://github.com/heeae-dev/algoHeethm/issues)
 
 매주 같은 백준 문제 7개를 풉니다. 하루에 몇 문제씩 풀지는 각자 정합니다.
 
