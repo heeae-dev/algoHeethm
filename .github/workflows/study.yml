@@ -1,0 +1,31 @@
+name: Study dashboard
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['study.json', 'dashboard.py', '.github/workflows/study.yml']
+permissions:
+  contents: write
+concurrency:
+  group: study-dashboard
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -v
+      - name: Collect submissions
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+        run: python3 dashboard.py
+      - name: Publish progress
+        run: |
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '[Study] 주간 풀이 현황 갱신'
+          git push
