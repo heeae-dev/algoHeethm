@@ -27,5 +27,5 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m '[Study] 주간 풀이 현황 갱신'
+          git commit -m '[Docs] 주간 풀이 현황 갱신'
           git push
